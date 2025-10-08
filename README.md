@@ -6,6 +6,10 @@ A complete, free, and locally-running AI chatbot system for answering questions 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+##  Image
+
+![chatbotscreenshot](https://github.com/user-attachments/assets/16bb988c-344d-4840-b275-06b3769e70b3)
+
 ## 🌟 Features
 
 - **100% Free**: No API costs, runs entirely on your machine
