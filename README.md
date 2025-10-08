@@ -8,7 +8,7 @@ A complete, free, and locally-running AI chatbot system for answering questions 
 
 ##  Image
 
-![chatbotscreenshot](https://github.com/user-attachments/assets/16bb988c-344d-4840-b275-06b3769e70b3)
+![chatbotscreenshot](https://github.com/user-attachments/assets/ceca0322-bfb2-44a2-9cfa-9cade09acbdd)
 
 ## 🌟 Features
 
